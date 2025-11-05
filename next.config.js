@@ -4,6 +4,11 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  trailingSlash: true,
+
+};
+export default {
+  base: './',
 }
 
-module.exports = nextConfig
+module.exports = nextConfig;
